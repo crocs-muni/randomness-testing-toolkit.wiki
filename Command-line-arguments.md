@@ -1,0 +1,17 @@
+## General settings
+
+* **-b \<battery\>** _Mandatory_  
+Sets battery that will be executed in this run of the program. **\<battery\>** can have following values: **dieharder**, **nist_sts**, **tu01_smallcrush**, **tu01_crush**, **tu01_bigcrush**, **tu01_rabbit**, **tu01_alphabit** and **tu01_blockalphabit**.
+* **-f \<path\>** _Mandatory_  
+Sets the path to file with binary data that will be analyzed by the battery. **\<path\>** can be absolute or relative to your working directory.
+* **-c \<path\>** _Mandatory_  
+Sets the path to file with configuration of the battery execution. For more information about structure of this file see [here](#). Sample configuration files can be found in directory **configuration_files**.
+* **-t \<test-id\>** _Optional_  
+If set, only single test with id **\<test-id\>** will be executed from the battery. If left empty, tests that are defined in file with battery configuration.
+* **-h** _Optional_  
+This option will bring up the help message with arguments.
+
+## Rasult storage settings
+### MySQL Database Result storage
+* **--mysql \<experiment-id\>** _Optional_  
+If used, MySQL Storage will be used instead of File Storage. **\<experiment-id\>** is id of experiment that is already created in the database and to which will be added results of this RTT run.
