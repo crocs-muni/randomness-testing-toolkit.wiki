@@ -4,8 +4,8 @@ Welcome to the randomness-testing-toolkit wiki!
 
 * **Installation - TBD**
 Build instructions and prerequisites for installing Randomness Testing Toolkit on local machine.
-* **Toolkit Settings - TBD**
-Overview of settings needed by the toolkit to run.
+* **[Toolkit settings](Toolkit-settings)**  
+Overview of settings needed by the toolkit to run properly.
 * **Command-line interface - TBD**
 Covers possible command-line options.
 * **Run configuration - TBD**
