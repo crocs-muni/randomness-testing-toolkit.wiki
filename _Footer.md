@@ -1,2 +1,1 @@
-* **Test**  
-* **Footer**  
+[WIKI Home Page](Home)
