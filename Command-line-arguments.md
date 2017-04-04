@@ -5,7 +5,7 @@ Sets battery that will be executed in this run of the program. **\<battery\>** c
 * **-f \<path\>** _Mandatory_  
 Sets the path to file with binary data that will be analyzed by the battery. **\<path\>** can be absolute or relative to your working directory.
 * **-c \<path\>** _Mandatory_  
-Sets the path to file with configuration of the battery execution. **\<path\>** can be absolute or relative to your working directory. For more information about structure of this file see [here](#). Sample configuration files can be found in directory **configuration_files**.
+Sets the path to file with battery execution configuration. **\<path\>** can be absolute or relative to your working directory. For more information about structure of this file see [here](Battery-execution-configuration). Sample configuration files can be found in directory **configuration_files**.
 * **-t \<test-id\>** _Optional_  
 If set, only single test with id **\<test-id\>** will be executed from the battery. If left empty, tests that are defined in file with battery configuration.
 * **-h** _Optional_  
