@@ -8,8 +8,8 @@ Build instructions for installing Randomness Testing Toolkit on your local machi
 Overview of settings needed by the toolkit to run properly.
 * **[Command-line interface](Command-line-arguments)**  
 Covers command-line arguments accepted by the program.
-* **Run configuration - TBD**
-Options in input file.
+* **[Battery execution configuration](Battery-execution-configuration)**  
+How to modify settings of battery that will be executed.
 * **Output - TBD**
 
 ## Developer documentation
