@@ -7,7 +7,7 @@ The repository contains few predefined configuration files that can be used for 
 
 Name of the file tells you how much data (at minumum) you should use with given configuration. E.g. it's okay to analyze two megabytes of data with file **1MB.json** but it is not okay to use configuration in file **10MB.json** and so on.
 
-#### configuration_files/default-8GB.json
+### configuration_files/default-8GB.json
 This configuration needs at least 8 388 608 000 (8 000 * 1 024 * 1 024) bytes of data. It is intended to run all batteries (except for TestU01 Big Crush, which consumes too much data) in their default settings. Therefore all tests in the batteries will be executed (almost) as if you provided the data directly into the battery (not through RTT). Execution time should not exceed one hour.
 
 **Individual battery notes:**
@@ -19,7 +19,7 @@ This configuration needs at least 8 388 608 000 (8 000 * 1 024 * 1 024) bytes of
 * **TestU01 Big Crush** No tests will be executed.
 * **TestU01 Rabbit, Alphabit, Block Alphabit** Batteries are set so that they will not process more than 8 388 608 000 bytes of data. All 26, 9, 54 variants of all tests (respectively) will be executed.
     
-#### configuration_files/based-on-data-length/1MB.json
+### configuration_files/based-on-data-length/1MB.json
 Configuration with focus on processing as little data as posible. Will not process more than 1MB of data (1 000 000 bytes). The run will finish very quickly (seconds).
 
 **Individual battery notes:**
@@ -28,7 +28,7 @@ Configuration with focus on processing as little data as posible. Will not proce
 * **NIST STS, TestU01 (Small, Big) Crush** No tests will be executed.
 * **TestU01 Rabbit, Alphabit, Block Alphabit** Batteries are set so that they will not process more than 1 000 000 bytes of data. All 26, 9, 54 variants of all tests (respectively) will be executed.
 
-#### configuration_files/based-on-data-length/10MB.json
+### configuration_files/based-on-data-length/10MB.json
 This configuration will process 10MB (10 000 000 bytes) of data at most and will finish in seconds.
 
 **Individual battery notes:**
@@ -38,7 +38,7 @@ This configuration will process 10MB (10 000 000 bytes) of data at most and will
 * **TestU01 (Small, Big) Crush** No tests will be executed.
 * **TestU01 Rabbit, Alphabit, Block Alphabit** Batteries are set so that they will not process more than 10 000 000 bytes of data. All 26, 9, 54 variants of all tests (respectively) will be executed.
 
-#### configuration_files/based-on-data-length/50MB.json
+### configuration_files/based-on-data-length/50MB.json
 This configuration will process 50MB (50 000 000) of data at most and will finish in few minutes.
 
 **Individual battery notes:**
@@ -49,7 +49,7 @@ This configuration will process 50MB (50 000 000) of data at most and will finis
 * **TestU01 (Big) Crush** No tests will be executed.
 * **TestU01 Rabbit, Alphabit, Block Alphabit** Batteries are set so that they will not process more than 50 000 000 bytes of data. All 26, 9, 54 variants of all tests (respectively) will be executed.
 
-#### configuration_files/based-on-data-length/75MB.json**  
+### configuration_files/based-on-data-length/75MB.json**  
 This configuration will process 75MB (75 000 000) of data at most and will finish in few minutes.
 
 **Individual battery notes:**
@@ -60,7 +60,7 @@ This configuration will process 75MB (75 000 000) of data at most and will finis
 * **TestU01 (Big) Crush** No tests will be executed.
 * **TestU01 Rabbit, Alphabit, Block Alphabit** Batteries are set so that they will not process more than 75 000 000 bytes of data. All 26, 9, 54 variants of all tests (respectively) will be executed.
     
-#### configuration_files/based-on-data-length/100MB.json**  
+### configuration_files/based-on-data-length/100MB.json**  
 This configuration will process 100MB (100 000 000) of data at most and will finish in about 10 minutes. More serious biases can be discovered even in this configuration.
 
 **Individual battery notes:**
@@ -71,7 +71,7 @@ This configuration will process 100MB (100 000 000) of data at most and will fin
 * **TestU01 (Big) Crush** No tests will be executed.
 * **TestU01 Rabbit, Alphabit, Block Alphabit** Batteries are set so that they will not process more than 100 000 000 bytes of data. All 26, 9, 54 variants of all tests (respectively) will be executed.
     
-#### configuration_files/based-on-data-length/250MB.json**  
+### configuration_files/based-on-data-length/250MB.json**  
 This configuration will process 250MB (250 000 000) of data at most and will finish in about 20 minutes. More serious biases can be discovered in this configuration.
 
 **Individual battery notes:**
@@ -82,7 +82,7 @@ This configuration will process 250MB (250 000 000) of data at most and will fin
 * **TestU01 (Big) Crush** No tests will be executed.
 * **TestU01 Rabbit, Alphabit, Block Alphabit** Batteries are set so that they will not process more than 250 000 000 bytes of data. All 26, 9, 54 variants of all tests (respectively) will be executed.
     
-#### configuration_files/based-on-data-length/500MB.json**  
+### configuration_files/based-on-data-length/500MB.json**  
 This configuration will process 500MB (500 000 000) of data at most and will finish in about 30-40 minutes. Serious biases can be discovered in this configuration.
 
 **Individual battery notes:**
@@ -94,7 +94,7 @@ This configuration will process 500MB (500 000 000) of data at most and will fin
 * **TestU01 Big Crush** No tests will be executed.
 * **TestU01 Rabbit, Alphabit, Block Alphabit** Batteries are set so that they will not process more than 500 000 000 bytes of data. All 26, 9, 54 variants of all tests (respectively) will be executed.
     
-#### configuration_files/based-on-data-length/1000MB.json**  
+### configuration_files/based-on-data-length/1000MB.json**  
 This configuration will process 1 000MB (1 000 000 000) of data at most and will finish in about an hour (will vary between batteries). Very serious biases can be discovered in this configuration.
 
 **Individual battery notes:**
@@ -110,6 +110,6 @@ This configuration will process 1 000MB (1 000 000 000) of data at most and will
 ## Configuration file structure
 ### General settings
 ### Battery specific settings
-#### NIST STS
-#### DIEHARDER
-#### TestU01
+### NIST STS
+### DIEHARDER
+### TestU01
