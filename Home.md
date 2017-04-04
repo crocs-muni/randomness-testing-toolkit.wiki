@@ -6,8 +6,8 @@ Welcome to the randomness-testing-toolkit wiki!
 Build instructions for installing Randomness Testing Toolkit on your local machine.
 * **[Toolkit settings](Toolkit-settings)**  
 Overview of settings needed by the toolkit to run properly.
-* **Command-line interface - TBD**
-Covers possible command-line options.
+* **[Command-line interface](Command-line-arguments)** \\
+Covers command-line arguments accepted by the program.
 * **Run configuration - TBD**
 Options in input file.
 * **Output - TBD**
