@@ -1,2 +1,2 @@
-* ** Test **  
-* ** Footer **  
+* **Test**  
+* **Footer**  
