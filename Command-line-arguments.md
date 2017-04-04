@@ -11,7 +11,7 @@ If set, only single test with id **\<test-id\>** will be executed from the batte
 * **-h** _Optional_  
 This option will bring up the help message with arguments.
 
-## Rasult storage settings
+## Result storage settings
 ### MySQL Database Result storage
 * **--mysql \<experiment-id\>** _Optional_  
 If used, MySQL Storage will be used instead of File Storage. **\<experiment-id\>** is id of experiment that is already created in the database and to which will be added results of this RTT run.
