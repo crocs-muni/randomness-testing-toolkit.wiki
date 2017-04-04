@@ -2,6 +2,8 @@ Welcome to the randomness-testing-toolkit wiki!
 
 ## User documentation
 
+* **[RTT specific terms](#)**  
+Explanation of some termites.
 * **[Installation](Installation)**  
 Build instructions for installing Randomness Testing Toolkit on your local machine.
 * **[Toolkit settings](Toolkit-settings)**  
