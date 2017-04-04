@@ -1,1 +1,1 @@
-[RTT Documentation](Home) | [CRoCS](www.crcs.cz) 
+[RTT Documentation](Home) | [CRoCS](https://crocs.fi.muni.cz)
