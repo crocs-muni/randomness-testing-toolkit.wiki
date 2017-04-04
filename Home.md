@@ -2,7 +2,7 @@ Welcome to the randomness-testing-toolkit wiki!
 
 ## User documentation
 
-* **[RTT specific terms](#)**  
+* **[Specific RTT terms](Specific-RTT-terms)**  
 Explanation of some termites.
 * **[Installation](Installation)**  
 Build instructions for installing Randomness Testing Toolkit on your local machine.
@@ -13,6 +13,7 @@ Covers command-line arguments accepted by the program.
 * **[Battery execution configuration](Battery-execution-configuration)**  
 How to modify settings of battery that will be executed.
 * **Output - TBD**
+Logs and reports and database and sotrages and stuff.
 
 ## Developer documentation
 
