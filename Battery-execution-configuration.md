@@ -113,62 +113,62 @@ This is allowed structure of the JSON file. The tags are explained below. This i
     //    "-b dieharder -f file.dat -c cfg.json"
     //Tests from DIEHARDER battery will be executed
     {
-        "randomness-testing-toolkit": {
-            //dieharder-settings tag will be used
-            "dieharder-settings": {
-                "defaults": {
-                    //Tests ID was not defined in the arguments.
-                    //Tests 1, 5, 6 will be executed.
-                    "test-ids": ["1","8-9"]
-                    "psamples": 100
+      "randomness-testing-toolkit": {
+        //dieharder-settings tag will be used
+        "dieharder-settings": {
+          "defaults": {
+            //Tests ID was not defined in the arguments.
+            //Tests 1, 8, 9 will be executed.
+            "test-ids": ["1","8-9"]
+            "psamples": 100
+          },
+          "test-specific-settings": [
+            //Test 1 doesn't have its special tag. Value of psamples
+            //will fall back to default 100
+            {
+              //Test 8 will have value of psamples set to 50
+              "test-id": 8,
+              "psamples": 50
+            },
+            {
+              //This test will be executed in two variants
+              "test-id": 9,
+              "psamples": 200,
+              "variants": [
+                {
+                  //This variant will have psamples set to 100
+                  "psamples": 100
                 },
-                "test-specific-settings": [
-                    //Test 1 doesn't have its special tag. Value of psamples
-                    //will fall back to default 100
-                    {
-                        //Test 8 will have value of psamples set to 50
-                        "test-id": 8,
-                        "psamples": 50
-                    },
-                    {
-                        //This test will be executed in two variants
-                        "test-id": 9,
-                        "psamples": 200,
-                        "variants": [
-                            {
-                                //This variant will have psamples set to 100
-                                "psamples": 100
-                            },
-                            {
-                                //This variant doesn't have defined psamples options.
-                                //Value of psamples will fall back to test, which is 200
-                            },
-                        ]
-                    },
-                ]                      
-            }
-            //nist-sts-settings tag will be ignored
-            "nist-sts-settings": {
-                "defaults": {
-                    "test-ids": ["1-15"],    
-                    "stream-size": "1000000",
-                    "stream-count": "1000"
-                },
-            }
-            //testu01-settings tag will be ignored
-            "testu01-settings": {
-                "defaults": {
-                    //Note different default setting for Crush and Small Crush battery
-                    //Similar approach must be used in test-specific-settings too
-                    "small-crush": {
-                        "test-ids": [1-10]
-                    },
-                    "crush": {
-                        "test-ids": [1-96]
-                    }
+                {
+                  //This variant doesn't have defined psamples options.
+                  //Value of psamples will fall back to test, which is 200
                 }
+              ]
             }
+          ]
+        },
+        //nist-sts-settings tag will be ignored
+        "nist-sts-settings": {
+          "defaults": {
+            "test-ids": ["1-15"],    
+            "stream-size": "1000000",
+            "stream-count": "1000"
+          },
+        },
+        //testu01-settings tag will be ignored
+        "testu01-settings": {
+          "defaults": {
+            //Note different default setting for Crush and Small Crush battery
+            //Similar approach must be used in test-specific-settings too
+            "small-crush": {
+              "test-ids": [1-10]
+            },
+            "crush": {
+              "test-ids": [1-96]
+            }
+          }
         }
+      }
     }
     
 
@@ -207,7 +207,7 @@ Sets how many times will be the test repeated before final result is calculated.
 * **arguments**
 Allows you to pass additional arguments to the DIEHARDER binary. Format is expected as single string of argument-value pairs separated by spaces. For summary of arguments allowed by DIEHARDER, see its documentation.
 
-    "arguments": "-n 2 -t 10000"
+        "arguments": "-n 2 -t 10000"
 
 
 #### TestU01
@@ -226,13 +226,13 @@ Usable only with block alphabit battery. Will set reorder of bits in 32 bit grou
 * **parameters**  
 Usable only with (small, big) crush batteries. Will set custom parameters on specific test. Each test has different parameters, you can find them in TestU01 documentation. You have to set values for all available parameters.
 
-    //Parameters of test smars_BirthdaySpacings
-    "parameters": {
-        "N": "1",
-        "n": "10000",
-        "r": "0",
-        "d": "1000000",
-        "t": "2",
-        "p": "1"
-    }
+        //Parameters of test smars_BirthdaySpacings
+        "parameters": {
+          "N": "1",
+          "n": "10000",
+          "r": "0",
+          "d": "1000000",
+          "t": "2",
+          "p": "1"
+        }
 
