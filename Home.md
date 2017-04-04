@@ -15,6 +15,6 @@ Options in input file.
 ## Developer documentation
 
 * **Program modules overview - TBD**
-* **Implementing additional batteries**
+* **Implementing additional batteries - TBD**
 
 
