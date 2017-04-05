@@ -199,7 +199,7 @@ Sets **bit** size of single stream of data that will be used for testing.
 * **stream-count**  
 Sets number of streams of data that will be used for testing. E.g. if this value would be 100, then the test would be repeated 100 times each time with different stream of length **stream-size**
 * **block-length**  
-Some tests split data into blocks, you can modify **bit** length of the blocks. For details on which tests use block, see documentation of tests in [NIST STS](http://csrc.nist.gov/groups/ST/toolkit/rng/documents/SP800-22rev1a.pdf).
+Some tests split data into blocks, you can modify **bit** length of the blocks. For details on which tests use block, see [documentation](http://csrc.nist.gov/groups/ST/toolkit/rng/documents/SP800-22rev1a.pdf) of tests in NIST STS.
 
 #### DIEHARDER
 * **psamples**
