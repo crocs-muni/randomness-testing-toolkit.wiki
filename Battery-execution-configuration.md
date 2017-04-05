@@ -199,13 +199,13 @@ Sets **bit** size of single stream of data that will be used for testing.
 * **stream-count**  
 Sets number of streams of data that will be used for testing. E.g. if this value would be 100, then the test would be repeated 100 times each time with different stream of length **stream-size**
 * **block-length**  
-Some tests split data into blocks, you can modify **bit** length of the blocks. For details on which tests use block, see documentation of NIST STS.
+Some tests split data into blocks, you can modify **bit** length of the blocks. For details on which tests use block, see documentation of tests in [NIST STS](http://csrc.nist.gov/groups/ST/toolkit/rng/documents/SP800-22rev1a.pdf).
 
 #### DIEHARDER
 * **psamples**
 Sets how many times will be the test repeated before final result is calculated. 
 * **arguments**
-Allows you to pass additional arguments to the DIEHARDER binary. Format is expected as single string of argument-value pairs separated by spaces. For summary of arguments allowed by DIEHARDER, see its documentation.
+Allows you to pass additional arguments to the DIEHARDER binary. Format is expected as single string of argument-value pairs separated by spaces. For summary of arguments allowed by DIEHARDER, see its [documentation](http://www.phy.duke.edu/~rgb/General/dieharder.php).
 
         "arguments": "-n 2 -t 10000"
 
@@ -224,7 +224,7 @@ Usable only with (block) alphabit batteries.  Sets how many bits from each 32 bi
 * **bit-w**  
 Usable only with block alphabit battery. Will set reorder of bits in 32 bit groups.
 * **parameters**  
-Usable only with (small, big) crush batteries. Will set custom parameters on specific test. Each test has different parameters, you can find them in TestU01 documentation. You have to set values for all available parameters.
+Usable only with (small, big) crush batteries. Will set custom parameters on specific test. Each test has different parameters, you can find them in TestU01 [documentation](http://simul.iro.umontreal.ca/testu01/guideshorttestu01.pdf). You have to set values for all available parameters.
 
         //Parameters of test smars_BirthdaySpacings
         "parameters": {
