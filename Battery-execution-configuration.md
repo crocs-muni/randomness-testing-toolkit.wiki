@@ -1,4 +1,4 @@
-To run RTT, you have to supply a file with battery execution configuration. This configuration modifies the way in which the tests contained in the chosen battery will be executed. You can find expected structure of configuration file [below](#configuration-file-structure)
+To run RTT, you have to supply a file with battery execution configuration. This configuration modifies the way in which the tests contained in the chosen battery will be executed. You can find expected structure of configuration file [below](#configuration-file-structure).
 
 **Disclaimer**: The descriptions may contain certain RTT specific terms. To avoid confusion, you can read their explanations [here](#Specific-RTT-terms).
 
