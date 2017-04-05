@@ -12,9 +12,9 @@ Overview of settings needed by the toolkit to run properly.
 Covers command-line arguments accepted by the program.
 * **[Battery execution configuration](Battery-execution-configuration)**  
 How to modify settings of battery that will be executed.
-* **[Storing results](Storing-results)**
+* **[Storing results](Storing-results)**  
 Overview of possible ways to store results of the battery execution.
-* **[Logging](Logging)
+* **[Logging](Logging)** 
 Overview of output log files.
 
 ## Developer documentation
