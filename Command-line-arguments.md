@@ -13,5 +13,7 @@ This option will bring up the help message with arguments.
 
 ## Result storage settings
 ### MySQL Database Result storage
+For information about this result storage read [this](Storing-results#mysql-storage).
+
 * **--mysql \<experiment-id\>** _Optional_  
 If used, MySQL Storage will be used instead of File Storage. **\<experiment-id\>** is ID of an experiment that is already created in the database and to which will be added results of this RTT run.
