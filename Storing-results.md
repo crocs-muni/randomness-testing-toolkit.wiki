@@ -1,6 +1,6 @@
 Results of RTT execution are stored using interface Battery::IStorage. Each implemented interface defines certain way in which the data will be stored. Overview of currently implemented storages follows.
 
-## FileStorage
+## File Storage
 For setting up locations of reports and main result table see [Toolkit settings](Toolkit-settings).
 
 Stores results in report files. It will generate single report file for each RTT execution that will contain full results of the battery execution, executed tests, their settings and so on. Then it will write result of the run (proportion of passed and total tests) into file with result table. Result table may exist before execution, then the result will be added into it. Separate RTT executions in the table are distingushed by the used battery and data file name. If there is already entry for the battery and filename, the old result will be overwritten.
