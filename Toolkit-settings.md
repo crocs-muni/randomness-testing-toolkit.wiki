@@ -7,7 +7,7 @@ JSON tree in the file rtt-settings.json must have following structure. Currently
 * **toolkit-settings** _Mandatory_  
 Root tag of the file.
     * **logger** _Mandatory_  
-    This section contains setting related to location of log files. All tags will be treated as directories. If the directories won't exist at the time of execution of the program, they will be created.
+    This section contains setting related to location of log files. All tags will be treated as directories. If the directories won't exist at the time of execution of the program, they will be created. For more information about logging see [page](Logging).
         * **dir-prefix** _Optional_  
         If set, value of this tag will be prefixed to all log locations. Can be used when all logger directories should have same parent directory.
         * **run-log-dir** _Mandatory_  
@@ -29,7 +29,7 @@ Root tag of the file.
         * **tu01-blockalphabit-dir** _Mandatory_  
         Sets location of files containing raw output of TestU01 Block Alphabit battery. Logfile will have name based on time of execution and input file.
     * **result-storage** _Optional_  
-    Section contains settings to result storages used during execution of the program. This tag is optional, as the program will not fail when the tag is missing in the file. But when the used storage will need some settings that were not set, execution will still end with error. This holds for all options in **result-storage** section.
+    Section contains settings to result storages used during execution of the program. This tag is optional, as the program will not fail when the tag is missing in the file. But when the used storage will need some settings that were not set, execution will still end with error. This holds for all options in **result-storage** section. For more information about result storages see [page](Storing-results).
         * **file** _Optional_  
         Section with settings needed for file result storage. All tags except **main-file** are treated as directories and will be created if they don't exist.
             * **main-file** _Optional_  
