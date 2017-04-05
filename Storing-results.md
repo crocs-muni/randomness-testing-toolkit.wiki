@@ -79,14 +79,18 @@ Stores results in report files. It will generate single report file for each RTT
 
     -----------------------------------------------------------
 
-## MySQLStorage
+## MySQL Storage
 For setting up connection to the database see [Toolkit settings](Toolkit-settings).
 
-This storage will save all relevant results and messages into MySQL Database. RTT program will insert the results of a battery execution into table battery and related subtables. 
+This storage will save all relevant results and messages into MySQL Database. RTT program will insert the results of a battery execution into table batteries and related subtables. 
 
-Before execution of RTT, there must exist experiment in the table experiments and RTT must be provided the ID of this experiment. Experiment groups multiple RTT executions into one pack. Usually it is analysis of single file with multiple batteries. **Table jobs is not used by RTT directly, it server to scheduling cumputational jobs on deployed servers**.
+Experiment groups multiple RTT executions into one pack. Usually it is analysis of single file with multiple batteries. 
 
-This storage can be used for deploying RTT as a service.
+**Before execution of RTT, there must exist experiment in the table experiments and RTT must be provided ID of this experiment.**
+
+**Table jobs is not used by RTT directly, it server to scheduling cumputational jobs on deployed servers**.
+
+This database storage can be used for deploying RTT as a service.
 
 For inspecting all table fields please refer to the file **rtt/storage/create_rtt_tables.sql**.
 
