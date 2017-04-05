@@ -7,7 +7,7 @@ JSON tree in the file rtt-settings.json must have following structure. Currently
 * **toolkit-settings** _Mandatory_  
 Root tag of the file.
     * **logger** _Mandatory_  
-    This section contains setting related to location of log files. All tags will be treated as directories. If the directories won't exist at the time of execution of the program, they will be created. For more information about logging see [page](Logging).
+    This section contains setting related to location of log files. All tags will be treated as directories. If the directories won't exist at the time of execution of the program, they will be created.
         * **dir-prefix** _Optional_  
         If set, value of this tag will be prefixed to all log locations. Can be used when all logger directories should have same parent directory.
         * **run-log-dir** _Mandatory_  
