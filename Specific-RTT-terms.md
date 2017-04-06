@@ -1,4 +1,4 @@
-Following entries explain some terms related to RTT configuration and implementation. 
+Following entries explain some expressions in context of RTT configuration and implementation. 
 
 #### Statistical battery
 Collection of statistical tests implemented by a third party. Examples of statistical batteries are NIST STS, DIEHARDER or TestU01. RTT serves as unified interface to these statistical batteries. 
