@@ -14,8 +14,6 @@ Covers command-line arguments accepted by the program.
 How to modify settings of battery that will be executed.
 * **[Storing results](Storing-results)**  
 Overview of possible ways to store results of the battery execution.
-* **[Logging](Logging)**  
-Overview of output log files.
 
 ## Developer documentation
 **TODO** - _Will be added when the time is right._
