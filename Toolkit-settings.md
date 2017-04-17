@@ -58,6 +58,8 @@ Root tag of the file.
             Address of the MySQL server with RTT database created. Use "127.0.0.1" or "localhost" if you are running the server locally.
             * **port** _Optional_  
             Port on which the MySQL server is accessible.
+            * **name** _Optional_  
+            Name of the scheme with RTT tables.
             * **credentials-file** _Optional_  
             Path to file that contains login information for the database. For structure of this file, see [below](#structure-of-the-file-with-login-credentials).
     * **binaries** _Mandatory_  
