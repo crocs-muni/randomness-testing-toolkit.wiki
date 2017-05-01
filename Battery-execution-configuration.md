@@ -155,17 +155,16 @@ This is allowed structure of the JSON file. The tags are explained below. This i
             "stream-count": "1000"
           },
         },
-        //testu01-settings tag will be ignored
-        "testu01-settings": {
+        //tu01-smallcrush-settings tag will be ignored
+        "tu01-smallcrush-settings": {
           "defaults": {
-            //Note different default setting for Crush and Small Crush battery
-            //Similar approach must be used in test-specific-settings too
-            "small-crush": {
-              "test-ids": [1-10]
-            },
-            "crush": {
-              "test-ids": [1-96]
-            }
+            "test-ids": [1-10]
+          }
+        }
+        //tu01-crush-settings tag will be ignored
+        "tu01-crush-settings": {
+          "defaults": {
+            "test-ids": [1-96]
           }
         }
       }
@@ -188,7 +187,7 @@ Used for identifying JSON objects inside test-specific-settings tag.
 * **variants**  
 Must be inside JSON object which is in test-specific-settings. If it is there multiple times, the test will be executed multiple times, each time with options as defined in respective variants. If some options are not defined in variant, value will at first fall back to option in test and then to defaults.
 * **\<battery\>-settings**  
-\<battery\> can be **dieharder**, **nist-sts** or **testu01**. This tag contains settings for specific battery.
+\<battery\> can be **dieharder**, **nist-sts**, **tu01-smallcrush**, **tu01-crush**, **tu01-bigcrush**, **tu01-rabbit**, **tu01-alphabit**, **tu01-blockalphabit**. This tag contains settings for specific battery.
 
 ### Battery specific settings
 Following settings are specific to each battery and should be used only in corresponding **\<battery\>-settings** tag.
@@ -211,8 +210,6 @@ Allows you to pass additional arguments to the DIEHARDER binary. Format is expec
 
 
 #### TestU01
-* **\<battery\>**  
-Specifies battery to which the options inside belong. Can have values **small-crush**, **crush**, **big-crush**, **rabbit**, **alphabit** and **block-alphabit**.
 * **repetitions**  
 Sets how many times will be the test repeated.
 * **bit-nb**  
