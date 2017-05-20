@@ -70,7 +70,7 @@ Root tag of the file.
         Path to DIEHARDER executable.
         * **testu01** _Mandatory_  
         Path to TestU01 executable.
-    * **miscelaneous** _Mandatory_  
+    * **miscellaneous** _Mandatory_  
     Section with various settings. It is mandatory, because some of the options below are mandatory.
         * **nist-sts** _Mandatory_  
         Settings related to NIST STS.
