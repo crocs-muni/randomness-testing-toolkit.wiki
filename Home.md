@@ -15,6 +15,4 @@ How to modify settings of battery that will be executed.
 * **[Storing results](Storing-results)**  
 Overview of possible ways to store results of the battery execution.
 
-## Developer documentation
-**TODO** - _Will be added when the time is right._
 
