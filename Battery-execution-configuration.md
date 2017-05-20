@@ -49,7 +49,7 @@ This configuration will process 50MB (50 000 000) of data at most and will finis
 * **TestU01 (Big) Crush** No tests will be executed.
 * **TestU01 Rabbit, Alphabit, Block Alphabit** Batteries are set so that they will not process more than 50 000 000 bytes of data. All 26, 9, 54 variants of all tests (respectively) will be executed.
 
-### configuration_files/based-on-data-length/75MB.json**  
+### configuration_files/based-on-data-length/75MB.json  
 This configuration will process 75MB (75 000 000) of data at most and will finish in few minutes.
 
 **Individual battery notes:**
@@ -60,7 +60,7 @@ This configuration will process 75MB (75 000 000) of data at most and will finis
 * **TestU01 (Big) Crush** No tests will be executed.
 * **TestU01 Rabbit, Alphabit, Block Alphabit** Batteries are set so that they will not process more than 75 000 000 bytes of data. All 26, 9, 54 variants of all tests (respectively) will be executed.
     
-### configuration_files/based-on-data-length/100MB.json**  
+### configuration_files/based-on-data-length/100MB.json
 This configuration will process 100MB (100 000 000) of data at most and will finish in about 10 minutes. More serious biases can be discovered even in this configuration.
 
 **Individual battery notes:**
@@ -71,7 +71,7 @@ This configuration will process 100MB (100 000 000) of data at most and will fin
 * **TestU01 (Big) Crush** No tests will be executed.
 * **TestU01 Rabbit, Alphabit, Block Alphabit** Batteries are set so that they will not process more than 100 000 000 bytes of data. All 26, 9, 54 variants of all tests (respectively) will be executed.
     
-### configuration_files/based-on-data-length/250MB.json**  
+### configuration_files/based-on-data-length/250MB.json
 This configuration will process 250MB (250 000 000) of data at most and will finish in about 20 minutes. More serious biases can be discovered in this configuration.
 
 **Individual battery notes:**
@@ -82,7 +82,7 @@ This configuration will process 250MB (250 000 000) of data at most and will fin
 * **TestU01 (Big) Crush** No tests will be executed.
 * **TestU01 Rabbit, Alphabit, Block Alphabit** Batteries are set so that they will not process more than 250 000 000 bytes of data. All 26, 9, 54 variants of all tests (respectively) will be executed.
     
-### configuration_files/based-on-data-length/500MB.json**  
+### configuration_files/based-on-data-length/500MB.json
 This configuration will process 500MB (500 000 000) of data at most and will finish in about 30-40 minutes. Serious biases can be discovered in this configuration.
 
 **Individual battery notes:**
@@ -94,7 +94,7 @@ This configuration will process 500MB (500 000 000) of data at most and will fin
 * **TestU01 Big Crush** No tests will be executed.
 * **TestU01 Rabbit, Alphabit, Block Alphabit** Batteries are set so that they will not process more than 500 000 000 bytes of data. All 26, 9, 54 variants of all tests (respectively) will be executed.
     
-### configuration_files/based-on-data-length/1000MB.json**  
+### configuration_files/based-on-data-length/1000MB.json  
 This configuration will process 1 000MB (1 000 000 000) of data at most and will finish in about an hour (will vary between batteries). Very serious biases can be discovered in this configuration.
 
 **Individual battery notes:**
